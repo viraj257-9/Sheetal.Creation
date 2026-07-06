@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Cart – Sheetal Creation</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/collection.css" />
+  <link rel="stylesheet" href="css/customize.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- =================== NAVBAR =================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <img src="images/logo/logo.png" alt="Sheetal Creation Logo" class="logo-img" onerror="this.style.display='none'" />
+        <span class="logo-text">Sheetal Creation</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="collection.html" class="nav-link">Collection</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="customize.html" class="nav-link active">My Cart</a></li>
+        <li><a href="enquire.html" class="nav-link btn-enquire">Enquire Now</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="collection.html" class="nav-icon-btn" title="Continue Shopping">
+          <i class="fas fa-store"></i>
+        </a>
+        <button class="nav-icon-btn" title="Cart">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="cart-badge" id="cartBadge" style="display:none">0</span>
+        </button>
+      </div>
+      <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+    </div>
+  </nav>
+
+  <!-- =================== PAGE HERO =================== -->
+  <section class="cart-page-hero">
+    <div class="cart-hero-content">
+      <h1 class="cart-hero-title"><i class="fas fa-shopping-bag"></i> My Cart</h1>
+      <p class="cart-hero-sub">Review, customize, and place your order</p>
+      <nav class="breadcrumb-nav">
+        <a href="index.html">Home</a>
+        <i class="fas fa-chevron-right"></i>
+        <a href="collection.html">Collection</a>
+        <i class="fas fa-chevron-right"></i>
+        <span>My Cart</span>
+      </nav>
+    </div>
+    <!-- Order progress steps -->
+    <div class="order-steps">
+      <div class="order-step active">
+        <div class="step-circle"><i class="fas fa-shopping-cart"></i></div>
+        <span>Cart</span>
+      </div>
+      <div class="step-line"></div>
+      <div class="order-step">
+        <div class="step-circle"><i class="fas fa-map-marker-alt"></i></div>
+        <span>Address</span>
+      </div>
+      <div class="step-line"></div>
+      <div class="order-step">
+        <div class="step-circle"><i class="fas fa-credit-card"></i></div>
+        <span>Payment</span>
+      </div>
+      <div class="step-line"></div>
+      <div class="order-step">
+        <div class="step-circle"><i class="fas fa-check"></i></div>
+        <span>Confirmed</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================== MAIN CART LAYOUT =================== -->
+  <section class="cart-section">
+    <div class="container">
+
+      <!-- EMPTY CART STATE -->
+      <div class="empty-cart-state" id="emptyCartState" style="display:none">
+        <div class="empty-cart-animation">
+          <div class="empty-bag-icon">
+            <i class="fas fa-shopping-bag"></i>
+            <div class="empty-bag-x"><i class="fas fa-times"></i></div>
+          </div>
+          <div class="empty-dots">
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+        <h2>Your cart is empty</h2>
+        <p>Looks like you haven't added anything yet.<br>Explore our stunning collections!</p>
+        <a href="collection.html" class="btn btn-primary">
+          <i class="fas fa-shopping-bag"></i> Shop Now
+        </a>
+        <a href="collection.html" class="continue-shopping-link">
+          <i class="fas fa-arrow-left"></i> Continue Shopping
+        </a>
+      </div>
+
+      <!-- CART CONTENT -->
+      <div class="cart-layout" id="cartLayout">
+
+        <!-- ---- LEFT: CART ITEMS ---- -->
+        <div class="cart-items-panel">
+
+          <!-- Toolbar -->
+          <div class="cart-toolbar">
+            <label class="select-all-wrap">
+              <input type="checkbox" id="selectAllCheckbox" />
+              <span class="custom-checkbox"></span>
+              <span class="select-all-label">Select All (<span id="totalItemsCount">0</span> items)</span>
+            </label>
+            <div class="cart-toolbar-actions">
+              <button class="bulk-action-btn" id="bulkDeleteBtn" title="Delete selected">
+                <i class="fas fa-trash"></i> Delete (<span id="selectedCount">0</span>)
+              </button>
+              <button class="bulk-action-btn" id="bulkWishlistBtn" title="Move selected to wishlist">
+                <i class="fas fa-heart"></i> Wishlist
+              </button>
+            </div>
+          </div>
+
+          <!-- Delivery Banner -->
+          <div class="delivery-banner" id="deliveryBanner">
+            <i class="fas fa-truck"></i>
+            <div class="delivery-banner-text">
+              <strong id="deliveryBannerMsg">Add items to unlock free delivery</strong>
+              <div class="delivery-progress-bar">
+                <div class="delivery-progress-fill" id="deliveryProgressFill" style="width:0%"></div>
+              </div>
+            </div>
+            <span class="free-tag" id="freeTag" style="display:none">FREE</span>
+          </div>
+
+          <!-- Cart Items List -->
+          <div id="cartItemsList">
+            <!-- Rendered by customize.js -->
+          </div>
+
+          <!-- Saved for Later -->
+          <div class="saved-later-section" id="savedLaterSection" style="display:none">
+            <h3 class="section-divider-title">
+              <i class="fas fa-bookmark"></i> Saved for Later
+              <span id="savedCount">(0)</span>
+            </h3>
+            <div id="savedItemsList"></div>
+          </div>
+
+          <!-- Continue Shopping -->
+          <a href="collection.html" class="continue-link">
+            <i class="fas fa-arrow-left"></i> Continue Shopping
+          </a>
+        </div>
+
+        <!-- ---- RIGHT: ORDER SUMMARY ---- -->
+        <aside class="cart-summary-panel" id="cartSummaryPanel">
+
+          <!-- Coupon -->
+          <div class="coupon-card">
+            <h3 class="summary-section-title"><i class="fas fa-tag"></i> Apply Coupon</h3>
+            <div class="coupon-input-row">
+              <input type="text" id="couponInput" class="coupon-input" placeholder="Enter coupon code" />
+              <button class="apply-coupon-btn" id="applyCouponBtn">Apply</button>
+            </div>
+            <div class="coupon-status" id="couponStatus"></div>
+            <div class="coupon-suggestions">
+              <span class="coupon-tag" data-code="SHEETAL10">SHEETAL10</span>
+              <span class="coupon-tag" data-code="FIRST20">FIRST20</span>
+              <span class="coupon-tag" data-code="FESTIVAL30">FESTIVAL30</span>
+            </div>
+          </div>
+
+          <!-- Price Breakdown -->
+          <div class="price-summary-card">
+            <h3 class="summary-section-title"><i class="fas fa-receipt"></i> Price Details</h3>
+            <div class="price-row">
+              <span>Price (<span id="summaryItemCount">0</span> items)</span>
+              <span id="summaryOriginal">₹0</span>
+            </div>
+            <div class="price-row discount-row">
+              <span><i class="fas fa-tag"></i> Discount</span>
+              <span id="summaryDiscount" class="discount-val">−₹0</span>
+            </div>
+            <div class="price-row discount-row" id="couponRow" style="display:none">
+              <span><i class="fas fa-percent"></i> Coupon Discount</span>
+              <span id="summaryCoupon" class="discount-val">−₹0</span>
+            </div>
+            <div class="price-row">
+              <span><i class="fas fa-truck"></i> Delivery Charges</span>
+              <span id="summaryDelivery" class="free-delivery-val">₹0</span>
+            </div>
+            <div class="price-divider"></div>
+            <div class="price-row total-row">
+              <strong>Total Amount</strong>
+              <strong id="summaryTotal" class="total-amount">₹0</strong>
+            </div>
+            <div class="savings-tag" id="savingsTag" style="display:none">
+              <i class="fas fa-smile"></i>
+              You save <strong id="savingsAmount">₹0</strong> on this order!
+            </div>
+          </div>
+
+          <!-- Checkout Button -->
+          <button class="checkout-btn" id="checkoutBtn">
+            <i class="fas fa-lock"></i> Proceed to Checkout
+          </button>
+          <p class="secure-note"><i class="fas fa-shield-alt"></i> 100% Secure Payments</p>
+
+          <!-- Trust Badges -->
+          <div class="trust-badges">
+            <div class="trust-badge"><i class="fas fa-undo"></i><span>7-Day Returns</span></div>
+            <div class="trust-badge"><i class="fas fa-certificate"></i><span>Genuine Products</span></div>
+            <div class="trust-badge"><i class="fas fa-headset"></i><span>24/7 Support</span></div>
+          </div>
+
+          <!-- Wishlist Preview -->
+          <div class="wishlist-preview-card" id="wishlistPreviewCard" style="display:none">
+            <h3 class="summary-section-title"><i class="fas fa-heart"></i> Your Wishlist</h3>
+            <div id="wishlistPreviewItems"></div>
+            <a href="collection.html" class="view-wishlist-link">View All <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================== CHECKOUT MODAL =================== -->
+  <div class="modal-backdrop" id="checkoutBackdrop"></div>
+  <div class="checkout-modal" id="checkoutModal">
+    <button class="modal-close-btn" id="closeCheckoutModal"><i class="fas fa-times"></i></button>
+    <div class="checkout-modal-content">
+      <h2 class="checkout-title"><i class="fas fa-map-marker-alt"></i> Delivery Address</h2>
+      <form class="checkout-form" id="checkoutForm">
+        <div class="form-row-2">
+          <div class="form-field">
+            <label>Full Name *</label>
+            <input type="text" placeholder="Your full name" required />
+          </div>
+          <div class="form-field">
+            <label>Phone *</label>
+            <input type="tel" placeholder="+91 9999999999" required />
+          </div>
+        </div>
+        <div class="form-field">
+          <label>Address Line 1 *</label>
+          <input type="text" placeholder="House no., building, street" required />
+        </div>
+        <div class="form-field">
+          <label>Address Line 2</label>
+          <input type="text" placeholder="Area, locality, landmark" />
+        </div>
+        <div class="form-row-3">
+          <div class="form-field">
+            <label>City *</label>
+            <input type="text" placeholder="City" required />
+          </div>
+          <div class="form-field">
+            <label>State *</label>
+            <select required>
+              <option value="">Select State</option>
+              <option>Maharashtra</option><option>Gujarat</option><option>Rajasthan</option>
+              <option>Delhi</option><option>Karnataka</option><option>Tamil Nadu</option>
+              <option>West Bengal</option><option>Uttar Pradesh</option><option>Kerala</option>
+              <option>Punjab</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label>Pincode *</label>
+            <input type="text" placeholder="400001" maxlength="6" required />
+          </div>
+        </div>
+        <div class="form-field">
+          <label>Special Instructions</label>
+          <textarea placeholder="Any custom tailoring notes, delivery instructions..." rows="3"></textarea>
+        </div>
+        <div class="payment-section">
+          <h3><i class="fas fa-credit-card"></i> Payment Method</h3>
+          <div class="payment-options">
+            <label class="payment-opt"><input type="radio" name="payment" value="upi" checked /> <i class="fas fa-mobile-alt"></i> UPI / GPay / PhonePe</label>
+            <label class="payment-opt"><input type="radio" name="payment" value="card" /> <i class="fas fa-credit-card"></i> Credit / Debit Card</label>
+            <label class="payment-opt"><input type="radio" name="payment" value="cod" /> <i class="fas fa-money-bill"></i> Cash on Delivery</label>
+            <label class="payment-opt"><input type="radio" name="payment" value="netbanking" /> <i class="fas fa-university"></i> Net Banking</label>
+          </div>
+        </div>
+        <button type="submit" class="checkout-btn" id="placeOrderBtn">
+          <i class="fas fa-check-circle"></i> Place Order — <span id="modalTotal">₹0</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- =================== ORDER SUCCESS MODAL =================== -->
+  <div class="modal-backdrop" id="successBackdrop"></div>
+  <div class="success-modal" id="successModal">
+    <div class="success-animation">
+      <div class="success-circle">
+        <i class="fas fa-check"></i>
+      </div>
+    </div>
+    <h2>Order Placed!</h2>
+    <p>Thank you for shopping with Sheetal Creation.<br>Your order is confirmed.</p>
+    <div class="order-id-box">Order ID: <strong id="generatedOrderId">SC-000000</strong></div>
+    <p class="success-sub">We'll WhatsApp you the details shortly.</p>
+    <a href="collection.html" class="btn btn-primary">Continue Shopping</a>
+  </div>
+
+  <!-- =================== DELETE CONFIRM DIALOG =================== -->
+  <div class="modal-backdrop" id="deleteBackdrop"></div>
+  <div class="confirm-dialog" id="confirmDialog">
+    <div class="confirm-icon"><i class="fas fa-exclamation-triangle"></i></div>
+    <h3 id="confirmTitle">Remove Item?</h3>
+    <p id="confirmMsg">Are you sure you want to remove this item from your cart?</p>
+    <div class="confirm-actions">
+      <button class="confirm-cancel-btn" id="confirmCancel">Cancel</button>
+      <button class="confirm-ok-btn" id="confirmOk">Remove</button>
+    </div>
+  </div>
+
+  <!-- =================== TOAST =================== -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- =================== FOOTER =================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="images/logo/logo.png" alt="Sheetal Creation" class="footer-logo" onerror="this.style.display='none'" />
+          <p class="footer-tagline">Crafting Elegance,<br />Stitch by Stitch.</p>
+          <div class="social-links">
+            <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://wa.me/919867934625" class="social-icon"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="collection.html">Collection</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="enquire.html">Enquire</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact Us</h4>
+          <ul>
+            <li><i class="fa-solid fa-location-dot"></i><span>Sheetal Creations, Classic Plaza, Gokhale Road, Thane – 400602</span></li>
+            <li><i class="fa-solid fa-phone"></i><a href="tel:+919867934625">+91 9867934625</a></li>
+            <li><i class="fa-brands fa-whatsapp"></i><a href="https://wa.me/919867934625">WhatsApp Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-hours">
+          <h4>Shop Hours</h4>
+          <ul>
+            <li><span>Tue – Sun</span><span>08:00 AM – 09:00 PM</span></li>
+            <li><span>Mon</span><span>09:00 AM – 01:00 PM</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Sheetal Creation. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919867934625" class="whatsapp-float" target="_blank">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/customize.js"></script>
+</body>
+</html>

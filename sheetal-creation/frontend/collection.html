@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Collections – Sheetal Creation</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/collection.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- =================== NAVBAR =================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <img src="images/logo/logo.png" alt="Sheetal Creation Logo" class="logo-img" onerror="this.style.display='none'" />
+        <span class="logo-text">Sheetal Creation</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="collection.html" class="nav-link active">Collection</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="customize.html" class="nav-link">My Cart</a></li>
+        <li><a href="enquire.html" class="nav-link btn-enquire">Enquire Now</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="nav-icon-btn" id="wishlistNavBtn" title="Wishlist">
+          <i class="fas fa-heart"></i>
+          <span class="cart-badge wishlist-badge" id="wishlistBadge" style="display:none">0</span>
+        </button>
+        <button class="nav-icon-btn" id="cartNavBtn" title="Cart">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="cart-badge" id="cartBadge" style="display:none">0</span>
+        </button>
+        <button class="nav-icon-btn" id="loginNavBtn" title="Login">
+          <i class="fas fa-user"></i>
+        </button>
+      </div>
+
+      <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+    </div>
+  </nav>
+
+  <!-- =================== PAGE HERO =================== -->
+  <section class="page-hero collection-hero">
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content" data-aos="fade-up">
+      <span class="section-tag">Curated Ethnic Wear</span>
+      <h1 class="page-hero-title">Our <span class="gold">Collections</span></h1>
+      <p class="page-hero-subtitle">Discover 15 categories of handpicked Indian ethnic wear — crafted for every woman, every occasion.</p>
+      <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <i class="fas fa-chevron-right"></i>
+        <span>Collections</span>
+      </nav>
+    </div>
+    <div class="hero-stat-strip">
+      <div class="hero-stat"><span>180+</span><small>Products</small></div>
+      <div class="hero-stat"><span>15</span><small>Categories</small></div>
+      <div class="hero-stat"><span>Free</span><small>Delivery ₹999+</small></div>
+      <div class="hero-stat"><span>Easy</span><small>Returns</small></div>
+    </div>
+  </section>
+
+  <!-- =================== CATEGORY STRIP =================== -->
+  <div class="category-strip" id="categoryStrip">
+    <div class="category-strip-inner">
+      <button class="cat-tab active" data-category="all">
+        <i class="fas fa-th-large"></i><span>All</span>
+      </button>
+      <button class="cat-tab" data-category="kurtis">
+        <i class="fas fa-tshirt"></i><span>Kurtis</span>
+      </button>
+      <button class="cat-tab" data-category="salwar-kameez">
+        <i class="fas fa-female"></i><span>Salwar Kameez</span>
+      </button>
+      <button class="cat-tab" data-category="sarees">
+        <i class="fas fa-water"></i><span>Sarees</span>
+      </button>
+      <button class="cat-tab" data-category="blouses">
+        <i class="fas fa-heart"></i><span>Blouses & Cholis</span>
+      </button>
+      <button class="cat-tab" data-category="lehenga">
+        <i class="fas fa-star"></i><span>Lehenga Choli</span>
+      </button>
+      <button class="cat-tab" data-category="anarkali">
+        <i class="fas fa-crown"></i><span>Anarkali Suits</span>
+      </button>
+      <button class="cat-tab" data-category="palazzo">
+        <i class="fas fa-arrows-alt-v"></i><span>Palazzo Suits</span>
+      </button>
+      <button class="cat-tab" data-category="sharara">
+        <i class="fas fa-layer-group"></i><span>Sharara & Gharara</span>
+      </button>
+      <button class="cat-tab" data-category="dupatta">
+        <i class="fas fa-wind"></i><span>Dupatta & Stoles</span>
+      </button>
+      <button class="cat-tab" data-category="nightwear">
+        <i class="fas fa-moon"></i><span>Nightwear</span>
+      </button>
+      <button class="cat-tab" data-category="coord-sets">
+        <i class="fas fa-clone"></i><span>Co-ord Sets</span>
+      </button>
+      <button class="cat-tab" data-category="churidar">
+        <i class="fas fa-grip-lines"></i><span>Churidar Sets</span>
+      </button>
+      <button class="cat-tab" data-category="dhoti-style">
+        <i class="fas fa-sort"></i><span>Dhoti Style</span>
+      </button>
+      <button class="cat-tab" data-category="fusion-wear">
+        <i class="fas fa-magic"></i><span>Fusion Wear</span>
+      </button>
+      <button class="cat-tab" data-category="bridal">
+        <i class="fas fa-gem"></i><span>Bridal & Wedding</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- =================== MAIN COLLECTION LAYOUT =================== -->
+  <section class="collection-section">
+    <div class="container">
+      <div class="collection-layout">
+
+        <!-- ---- FILTER SIDEBAR ---- -->
+        <aside class="filter-sidebar" id="filterSidebar">
+          <div class="filter-sidebar-header">
+            <h3><i class="fas fa-sliders-h"></i> Filters</h3>
+            <button class="clear-all-btn" id="clearAllFilters">Clear All</button>
+          </div>
+
+          <!-- Active Filter Chips (mobile/sidebar) -->
+          <div class="active-filter-chips" id="activeFilterChips"></div>
+
+          <!-- Sort By -->
+          <div class="filter-group" id="fg-sort">
+            <button class="filter-group-title">
+              Sort By <i class="fas fa-chevron-down fg-arrow"></i>
+            </button>
+            <div class="filter-group-body">
+              <div class="radio-options">
+                <label class="radio-opt"><input type="radio" name="sort" value="featured" checked /> Featured</label>
+                <label class="radio-opt"><input type="radio" name="sort" value="price-low" /> Price: Low to High</label>
+                <label class="radio-opt"><input type="radio" name="sort" value="price-high" /> Price: High to Low</label>
+                <label class="radio-opt"><input type="radio" name="sort" value="newest" /> Newest First</label>
+                <label class="radio-opt"><input type="radio" name="sort" value="rating" /> Top Rated</label>
+                <label class="radio-opt"><input type="radio" name="sort" value="discount" /> Best Discount</label>
+              </div>
+            </div>
+          </div>
+
+          <!-- Style (dynamic per category) -->
+          <div class="filter-group" id="fg-style">
+            <button class="filter-group-title">
+              Style / Type <i class="fas fa-chevron-down fg-arrow"></i>
+            </button>
+            <div class="filter-group-body">
+              <div class="checkbox-grid" id="styleOptions">
+                <!-- Filled by JS based on active category -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Price Range -->
+          <div class="filter-group" id="fg-price">
+            <button class="filter-group-title">
+              Price Range <i class="fas fa-chevron-down fg-arrow"></i>
+            </button>
+            <div class="filter-group-body">
+              <div class="price-inputs">
+                <div class="price-input-wrap">
+                  <span>₹</span>
+                  <input type="number" id="priceMin" value="0" min="0" max="50000" placeholder="Min" />
+                </div>
+                <span class="price-dash">—</span>
+                <div class="price-input-wrap">
+                  <span>₹</span>
+                  <input type="number" id="priceMax" value="50000" min="0" max="50000" placeholder="Max" />
+                </div>
+              </div>
+              <input type="range" id="priceRange" min="0" max="50000" value="50000" class="price-slider" />
+              <div class="price-slider-labels">
+                <span>₹0</span><span>₹50,000</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Size -->
+          <div class="filter-group" id="fg-size">
+            <button class="filter-group-title">
+              Size <i class="fas fa-chevron-down fg-arrow"></i>
+            </button>
+            <div class="filter-group-body">
+              <div class="size-chips" id="sizeFilter">
+                <button class="size-chip-btn" data-size="XS">XS</button>
+                <button class="size-chip-btn" data-size="S">S</button>
+                <button class="size-chip-btn" data-size="M">M</button>
+                <button class="size-chip-btn" data-size="L">L</button>
+                <button class="size-chip-btn" data-size="XL">XL</button>
+                <button class="size-chip-btn" data-size="XXL">XXL</button>
+                <button class="size-chip-btn" data-size="3XL">3XL</button>
+                <button class="size-chip-btn" data-size="4XL">4XL</button>
+                <button class="size-chip-btn" data-size="Custom">Custom</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Color -->
+          <div class="filter-group" id="fg-color">
+            <button class="filter-group-title">
+              Color <i class="fas fa-chevron-down fg-arrow"></i>
+            </button>
+            <div class="filter-group-body">
+              <div class="color-swatches" id="colorFilter">
+                <button class="color-swatch" data-color="red" style="background:#CC3333" title="Red"></button>
+                <button class="color-swatch" data-color="maroon" style="background:#8B1A4A" title="Maroon"></button>
+                <button class="color-swatch" data-color="pink" style="background:#E8698A" title="Pink"></button>
+                <button class="color-swatch" data-color="orange" style="background:#E87028" title="Orange"></button>
+                <button class="color-swatch" data-color="yellow" style="background:#E8C228" title="Yellow"></button>
+                <button class="color-swatch" data-color="gold" style="background:#C9A84C" title="Gold"></button>
+                <button class="color-swatch" data-color="green" style="background:#2E7D32" title="Green"></button>
+                <button class="color-swatch" data-color="teal" style="background:#00695C" title="Teal"></button>
+                <button class="color-swatch" data-color="blue" style="background:#1565C0" title="Blue"></button>
+                <button class="color-swatch" data-color="navy" style="background:#0D1B4B" title="Navy"></button>
+                <button class="color-swatch" data-color="purple" style="background:#6A1B9A" title="Purple"></button>
+                <button class="color-swatch" data-color="lavender" style="background:#9C4DCC" title="Lavender"></button>
+                <button class="color-swatch" data-color="white" style="background:#FFFFFF;border:1px solid #ddd" title="White"></button>
+                <button class="color-swatch" data-color="cream" style="background:#FBF8F3;border:1px solid #ddd" title="Cream"></button>
+                <button class="color-swatch" data-color="black" style="background:#1A1A1A" title="Black"></button>
+                <button class="color-swatch" data-color="grey" style="background:#757575" title="Grey"></button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Fabric -->
+          <div class="filter-group" id="fg-fabric">
+            <button class="filter-group-title">
+              Fabric <i class="fas fa-chevron-down fg-arrow"></i>
+            </button>
+            <div class="filter-group-body">
+              <div class="checkbox-list" id="fabricFilter">
+                <label class="check-opt"><input type="checkbox" value="Cotton" /> Cotton</label>
+                <label class="check-opt"><input type="checkbox" value="Silk" /> Silk</label>
+                <label class="check-opt"><input type="checkbox" value="Georgette" /> Georgette</label>
+                <label class="check-opt"><input type="checkbox" value="Chiffon" /> Chiffon</label>
+                <label class="check-opt"><input type="checkbox" value="Rayon" /> Rayon</label>
+                <label class="check-opt"><input type="checkbox" value="Crepe" /> Crepe</label>
+                <label class="check-opt"><input type="checkbox" value="Linen" /> Linen</label>
+                <label class="check-opt"><input type="checkbox" value="Net" /> Net</label>
+                <label class="check-opt"><input type="checkbox" value="Velvet" /> Velvet</label>
+                <label class="check-opt"><input type="checkbox" value="Banarasi" /> Banarasi</label>
+                <label class="check-opt"><input type="checkbox" value="Chanderi" /> Chanderi</label>
+                <label class="check-opt"><input type="checkbox" value="Khadi" /> Khadi</label>
+              </div>
+            </div>
+          </div>
+
+          <!-- Occasion -->
+          <div class="filter-group" id="fg-occasion">
+            <button class="filter-group-title">
+              Occasion <i class="fas fa-chevron-down fg-arrow"></i>
+            </button>
+            <div class="filter-group-body">
+              <div class="checkbox-list" id="occasionFilter">
+                <label class="check-opt"><input type="checkbox" value="Casual" /> Casual / Daily</label>
+                <label class="check-opt"><input type="checkbox" value="Office" /> Office / Formal</label>
+                <label class="check-opt"><input type="checkbox" value="Party" /> Party Wear</label>
+                <label class="check-opt"><input type="checkbox" value="Festive" /> Festive / Puja</label>
+                <label class="check-opt"><input type="checkbox" value="Wedding" /> Wedding</label>
+                <label class="check-opt"><input type="checkbox" value="Bridal" /> Bridal</label>
+              </div>
+            </div>
+          </div>
+
+          <!-- Rating -->
+          <div class="filter-group" id="fg-rating">
+            <button class="filter-group-title">
+              Customer Rating <i class="fas fa-chevron-down fg-arrow"></i>
+            </button>
+            <div class="filter-group-body">
+              <div class="radio-options">
+                <label class="radio-opt"><input type="radio" name="rating" value="0" checked /> All Ratings</label>
+                <label class="radio-opt"><input type="radio" name="rating" value="4" /> ★ 4 &amp; Above</label>
+                <label class="radio-opt"><input type="radio" name="rating" value="3" /> ★ 3 &amp; Above</label>
+              </div>
+            </div>
+          </div>
+
+          <!-- Availability -->
+          <div class="filter-group" id="fg-avail">
+            <button class="filter-group-title">
+              Availability <i class="fas fa-chevron-down fg-arrow"></i>
+            </button>
+            <div class="filter-group-body">
+              <div class="checkbox-list">
+                <label class="check-opt"><input type="checkbox" id="filterNew" /> New Arrivals</label>
+                <label class="check-opt"><input type="checkbox" id="filterBestseller" /> Bestsellers</label>
+                <label class="check-opt"><input type="checkbox" id="filterDiscount" /> On Sale / Discount</label>
+              </div>
+            </div>
+          </div>
+
+        </aside>
+
+        <!-- ---- PRODUCT CONTENT ---- -->
+        <div class="product-content" id="productContent">
+
+          <!-- Product Toolbar -->
+          <div class="product-toolbar">
+            <div class="toolbar-left">
+              <button class="mobile-filter-btn" id="mobileFilterBtn">
+                <i class="fas fa-sliders-h"></i> Filters
+                <span class="filter-count-badge" id="filterCountBadge" style="display:none">0</span>
+              </button>
+              <p class="results-count" id="resultsCount">Showing all products</p>
+            </div>
+            <div class="toolbar-right">
+              <div class="view-toggles">
+                <button class="view-toggle active" data-view="grid" title="Grid view"><i class="fas fa-th"></i></button>
+                <button class="view-toggle" data-view="list" title="List view"><i class="fas fa-list"></i></button>
+              </div>
+              <select class="sort-select-desktop" id="sortSelectDesktop">
+                <option value="featured">Featured</option>
+                <option value="price-low">Price: Low to High</option>
+                <option value="price-high">Price: High to Low</option>
+                <option value="newest">Newest First</option>
+                <option value="rating">Top Rated</option>
+                <option value="discount">Best Discount</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Active Filter Tags (desktop) -->
+          <div class="active-tags-bar" id="activeTagsBar"></div>
+
+          <!-- Product Grid -->
+          <div class="product-grid grid-view" id="productGrid">
+            <!-- Rendered by collection.js -->
+          </div>
+
+          <!-- No Results -->
+          <div class="no-results" id="noResults" style="display:none">
+            <i class="fas fa-search"></i>
+            <h3>No products found</h3>
+            <p>Try changing or clearing your filters.</p>
+            <button class="btn btn-primary" onclick="document.getElementById('clearAllFilters').click()">Clear Filters</button>
+          </div>
+
+          <!-- Load More -->
+          <div class="load-more-wrap" id="loadMoreWrap">
+            <button class="load-more-btn" id="loadMoreBtn">
+              <i class="fas fa-plus"></i> Load More Products
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================== CART DRAWER =================== -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <div class="cart-drawer" id="cartDrawer">
+    <div class="cart-drawer-header">
+      <h3><i class="fas fa-shopping-bag"></i> Your Cart (<span id="drawerCount">0</span>)</h3>
+      <button class="close-drawer-btn" id="closeCartDrawer"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="cart-drawer-body" id="cartDrawerBody">
+      <div class="drawer-empty" id="drawerEmpty">
+        <i class="fas fa-shopping-bag"></i>
+        <p>Your cart is empty</p>
+        <small>Add items from the collection!</small>
+      </div>
+    </div>
+    <div class="cart-drawer-footer" id="cartDrawerFooter">
+      <div class="drawer-delivery-note">
+        <i class="fas fa-truck"></i>
+        <span id="deliveryNote">Add ₹999 worth items for free delivery</span>
+      </div>
+      <div class="drawer-progress-bar"><div class="drawer-progress-fill" id="drawerProgressFill"></div></div>
+      <div class="drawer-subtotal">
+        <span>Subtotal:</span>
+        <strong id="drawerSubtotal">₹0</strong>
+      </div>
+      <a href="customize.html" class="btn btn-primary drawer-checkout-btn">
+        <i class="fas fa-arrow-right"></i> View Cart & Checkout
+      </a>
+    </div>
+  </div>
+
+  <!-- =================== QUICK VIEW MODAL =================== -->
+  <div class="modal-backdrop" id="quickViewBackdrop"></div>
+  <div class="quick-view-modal" id="quickViewModal" role="dialog" aria-modal="true">
+    <button class="modal-close-btn" id="closeQuickView"><i class="fas fa-times"></i></button>
+    <div class="quick-view-content" id="quickViewContent">
+      <!-- Filled by JS -->
+    </div>
+  </div>
+
+  <!-- =================== LOGIN MODAL =================== -->
+  <div class="modal-backdrop" id="loginBackdrop"></div>
+  <div class="login-modal" id="loginModal">
+    <button class="modal-close-btn" id="closeLoginModal"><i class="fas fa-times"></i></button>
+    <div class="login-modal-content">
+      <h2 class="login-title">Welcome Back</h2>
+      <p class="login-sub">Sign in to your Sheetal Creation account</p>
+      <div class="login-tabs">
+        <button class="login-tab active" data-tab="login">Sign In</button>
+        <button class="login-tab" data-tab="register">Register</button>
+      </div>
+      <form class="login-form" id="loginForm">
+        <div class="form-field">
+          <label>Email</label>
+          <input type="email" placeholder="your@email.com" required />
+        </div>
+        <div class="form-field">
+          <label>Password</label>
+          <input type="password" placeholder="••••••••" required />
+        </div>
+        <button type="submit" class="btn btn-primary full-width-btn">Sign In</button>
+        <p class="forgot-link"><a href="#">Forgot password?</a></p>
+      </form>
+      <form class="login-form" id="registerForm" style="display:none">
+        <div class="form-field">
+          <label>Full Name</label>
+          <input type="text" placeholder="Your name" required />
+        </div>
+        <div class="form-field">
+          <label>Email</label>
+          <input type="email" placeholder="your@email.com" required />
+        </div>
+        <div class="form-field">
+          <label>Phone</label>
+          <input type="tel" placeholder="+91 9999999999" />
+        </div>
+        <div class="form-field">
+          <label>Password</label>
+          <input type="password" placeholder="Min 8 characters" required />
+        </div>
+        <button type="submit" class="btn btn-primary full-width-btn">Create Account</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- =================== TOAST =================== -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- =================== MOBILE FILTER OVERLAY =================== -->
+  <div class="mob-filter-overlay" id="mobFilterOverlay"></div>
+
+  <!-- =================== FOOTER =================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="images/logo/logo.png" alt="Sheetal Creation" class="footer-logo" onerror="this.style.display='none'" />
+          <p class="footer-tagline">Crafting Elegance,<br />Stitch by Stitch.</p>
+          <div class="social-links">
+            <a href="#" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://wa.me/919867934625" class="social-icon" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="collection.html">Collection</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="customize.html">My Cart</a></li>
+            <li><a href="enquire.html">Enquire</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact Us</h4>
+          <ul>
+            <li><i class="fa-solid fa-location-dot"></i><span>Sheetal Creations, Classic Plaza, Gokhale Road, Thane – 400602</span></li>
+            <li><i class="fa-solid fa-phone"></i><a href="tel:+919867934625">+91 9867934625</a></li>
+            <li><i class="fa-brands fa-whatsapp"></i><a href="https://wa.me/919867934625">WhatsApp Us</a></li>
+            <li><i class="fa-solid fa-envelope"></i><a href="mailto:sheetalcreation7@email.com">sheetalcreation7@email.com</a></li>
+          </ul>
+        </div>
+        <div class="footer-hours">
+          <h4>Shop Hours</h4>
+          <ul>
+            <li><span>Tue – Sun</span><span>08:00 AM – 09:00 PM</span></li>
+            <li><span>Mon</span><span>09:00 AM – 01:00 PM</span></li>
+          </ul>
+          <div class="footer-badge">
+            <i class="fa-solid fa-award"></i><span>Trusted Since 1990s</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Sheetal Creation. All rights reserved.</p>
+        <p>Designed with <i class="fa-solid fa-heart" style="color:#C9A84C"></i> for Sheetal Creation</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float -->
+  <a href="https://wa.me/919867934625" class="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/collection.js"></script>
+</body>
+</html>

@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enquire Now – Sheetal Creation</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/about.css" />
+  <link rel="stylesheet" href="css/enquire.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <img src="C:\Users\Vrutika\Downloads\sheetal_creation_logo_2.png" alt="Sheetal Creation Logo" class="logo-img" />
+        <span class="logo-text">Sheetal Creation</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="collection.html" class="nav-link">Collection</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="customize.html" class="nav-link">Customize</a></li>
+        <li><a href="enquire.html" class="nav-link btn-enquire active">Enquire Now</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===================== PAGE HERO ===================== -->
+  <section class="page-hero enquire-hero">
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-particles"></div>
+    <div class="page-hero-content" data-aos="fade-up">
+      <nav class="breadcrumb-nav" aria-label="breadcrumb">
+        <a href="index.html">Home</a>
+        <i class="fa-solid fa-angle-right"></i>
+        <span>Enquire Now</span>
+      </nav>
+      <span class="page-hero-tag">We'd Love to Hear From You</span>
+      <h1>Let's Create Something <span class="gold">Beautiful</span></h1>
+      <p>Tell us your vision — we'll bring it to life, stitch by stitch.</p>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT METHODS ===================== -->
+  <section class="contact-methods section-padding">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Reach Us <span class="gold">Your Way</span></h2>
+        <p class="section-subtitle">Whether you prefer a quick call, a WhatsApp message, or a visit — we are always here for you.</p>
+      </div>
+      <div class="contact-grid">
+
+        <a href="tel:+919867934625" class="contact-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="contact-card-icon">
+            <i class="fa-solid fa-phone"></i>
+          </div>
+          <h3>Call Us</h3>
+          <p>+91 9867934625</p>
+          <span class="contact-action">Tap to Call <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <a href="https://wa.me/919867934625" target="_blank" rel="noopener" class="contact-card contact-card--whatsapp" data-aos="fade-up" data-aos-delay="200">
+          <div class="contact-card-icon">
+            <i class="fa-brands fa-whatsapp"></i>
+          </div>
+          <h3>WhatsApp</h3>
+          <p>Chat with us directly</p>
+          <span class="contact-action">Message Now <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <a href="mailto:sheetalcreation7@email.com" class="contact-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="contact-card-icon">
+            <i class="fa-solid fa-envelope"></i>
+          </div>
+          <h3>Email Us</h3>
+          <p>sheetalcreation7@email.com</p>
+          <span class="contact-action">Send Email <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <div class="contact-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="contact-card-icon">
+            <i class="fa-solid fa-location-dot"></i>
+          </div>
+          <h3>Visit Us</h3>
+          <p>Classic Plaza, Gokhale Road, Thane – 400602</p>
+          <span class="contact-action">Get Directions <i class="fa-solid fa-arrow-right"></i></span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ENQUIRY FORM – MULTI STEP ===================== -->
+  <section class="enquire-form-section" id="form-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Enquire Now</span>
+        <h2 class="section-title">Tell Us About Your <span class="gold">Dream Outfit</span></h2>
+        <p class="section-subtitle">Fill in a few quick details and we'll get back to you within 24 hours.</p>
+      </div>
+
+      <div class="form-wrapper" data-aos="fade-up" data-aos-delay="100">
+
+        <!-- Progress Bar -->
+        <div class="form-progress">
+          <div class="progress-track">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+          <div class="progress-steps">
+            <div class="progress-step active" data-step="0">
+              <div class="ps-dot"><i class="fa-solid fa-user"></i></div>
+              <span>About You</span>
+            </div>
+            <div class="progress-step" data-step="1">
+              <div class="ps-dot"><i class="fa-solid fa-tshirt"></i></div>
+              <span>Your Vision</span>
+            </div>
+            <div class="progress-step" data-step="2">
+              <div class="ps-dot"><i class="fa-solid fa-sliders"></i></div>
+              <span>Details</span>
+            </div>
+            <div class="progress-step" data-step="3">
+              <div class="ps-dot"><i class="fa-solid fa-check"></i></div>
+              <span>Done!</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="enquiry-form" id="enquiryForm" novalidate>
+
+          <!-- STEP 1: About You -->
+          <div class="form-step active" id="step-0">
+            <div class="step-heading">
+              <h3>Hello! Tell us about yourself <span class="step-emoji">👋</span></h3>
+              <p>We'd love to know who we're creating for.</p>
+            </div>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="fullName">Full Name <span class="req">*</span></label>
+                <div class="input-wrap">
+                  <i class="fa-solid fa-user"></i>
+                  <input type="text" id="fullName" name="fullName" placeholder="Your full name" required />
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="phone">Phone Number <span class="req">*</span></label>
+                <div class="input-wrap">
+                  <i class="fa-solid fa-phone"></i>
+                  <input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX" required />
+                </div>
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="email">Email Address</label>
+              <div class="input-wrap">
+                <i class="fa-solid fa-envelope"></i>
+                <input type="email" id="email" name="email" placeholder="your@email.com (optional)" />
+              </div>
+            </div>
+            <div class="form-nav">
+              <span></span>
+              <button type="button" class="btn btn-primary btn-next" data-current="0">
+                Next Step <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- STEP 2: What Are You Looking For? -->
+          <div class="form-step" id="step-1">
+            <div class="step-heading">
+              <h3>What are you envisioning? <span class="step-emoji">✨</span></h3>
+              <p>Choose the type of outfit and the occasion.</p>
+            </div>
+
+            <div class="form-field">
+              <label>Type of Garment <span class="req">*</span></label>
+              <div class="garment-selector" id="garmentSelector">
+                <div class="garment-option" data-value="saree-blouse">
+                  <div class="garment-icon">🌸</div>
+                  <span>Saree Blouse</span>
+                </div>
+                <div class="garment-option" data-value="salwar-kameez">
+                  <div class="garment-icon">👗</div>
+                  <span>Salwar Kameez</span>
+                </div>
+                <div class="garment-option" data-value="lehenga-choli">
+                  <div class="garment-icon">💃</div>
+                  <span>Lehenga &amp; Choli</span>
+                </div>
+                <div class="garment-option" data-value="kurti">
+                  <div class="garment-icon">🧡</div>
+                  <span>Kurti</span>
+                </div>
+                <div class="garment-option" data-value="suit">
+                  <div class="garment-icon">🎭</div>
+                  <span>Suit / Jacket</span>
+                </div>
+                <div class="garment-option" data-value="other">
+                  <div class="garment-icon">✨</div>
+                  <span>Other</span>
+                </div>
+              </div>
+              <input type="hidden" id="garmentType" name="garmentType" />
+            </div>
+
+            <div class="form-field">
+              <label>Occasion <span class="req">*</span></label>
+              <div class="occasion-selector">
+                <label class="occasion-option">
+                  <input type="radio" name="occasion" value="bridal" />
+                  <div class="occasion-pill"><i class="fa-solid fa-ring"></i> Bridal / Wedding</div>
+                </label>
+                <label class="occasion-option">
+                  <input type="radio" name="occasion" value="festival" />
+                  <div class="occasion-pill"><i class="fa-solid fa-fire-flame-curved"></i> Festival / Pooja</div>
+                </label>
+                <label class="occasion-option">
+                  <input type="radio" name="occasion" value="casual" />
+                  <div class="occasion-pill"><i class="fa-solid fa-sun"></i> Casual / Everyday</div>
+                </label>
+                <label class="occasion-option">
+                  <input type="radio" name="occasion" value="office" />
+                  <div class="occasion-pill"><i class="fa-solid fa-briefcase"></i> Office / Formal</div>
+                </label>
+                <label class="occasion-option">
+                  <input type="radio" name="occasion" value="party" />
+                  <div class="occasion-pill"><i class="fa-solid fa-champagne-glasses"></i> Party / Celebration</div>
+                </label>
+                <label class="occasion-option">
+                  <input type="radio" name="occasion" value="other" />
+                  <div class="occasion-pill"><i class="fa-solid fa-sparkles"></i> Other</div>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-nav">
+              <button type="button" class="btn-back" data-current="1">
+                <i class="fa-solid fa-arrow-left"></i> Back
+              </button>
+              <button type="button" class="btn btn-primary btn-next" data-current="1">
+                Next Step <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- STEP 3: Details -->
+          <div class="form-step" id="step-2">
+            <div class="step-heading">
+              <h3>A few more details <span class="step-emoji">📋</span></h3>
+              <p>Help us understand your timeline, budget, and any special requests.</p>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="timeline">Preferred Timeline <span class="req">*</span></label>
+                <div class="input-wrap input-wrap--select">
+                  <i class="fa-solid fa-calendar"></i>
+                  <select id="timeline" name="timeline" required>
+                    <option value="" disabled selected>Select timeline…</option>
+                    <option value="asap">As soon as possible (within 1 week)</option>
+                    <option value="2-3weeks">Within 2–3 weeks</option>
+                    <option value="1month">Within a month</option>
+                    <option value="flexible">No rush — I'm flexible</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="budget">Approx. Budget</label>
+                <div class="input-wrap input-wrap--select">
+                  <i class="fa-solid fa-indian-rupee-sign"></i>
+                  <select id="budget" name="budget">
+                    <option value="" disabled selected>Select budget range…</option>
+                    <option value="under500">Under ₹500</option>
+                    <option value="500-1500">₹500 – ₹1,500</option>
+                    <option value="1500-3000">₹1,500 – ₹3,000</option>
+                    <option value="3000-6000">₹3,000 – ₹6,000</option>
+                    <option value="above6000">Above ₹6,000</option>
+                    <option value="discuss">Prefer to discuss in person</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="message">Design Notes / Special Requests</label>
+              <div class="input-wrap input-wrap--textarea">
+                <i class="fa-solid fa-pencil"></i>
+                <textarea id="message" name="message" rows="4"
+                  placeholder="Describe your dream outfit — fabric preference, design inspiration, colour, embroidery, anything that matters to you…"></textarea>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label>How did you hear about us?</label>
+              <div class="source-selector">
+                <label class="source-option">
+                  <input type="radio" name="source" value="instagram" />
+                  <div class="source-pill"><i class="fa-brands fa-instagram"></i> Instagram</div>
+                </label>
+                <label class="source-option">
+                  <input type="radio" name="source" value="whatsapp" />
+                  <div class="source-pill"><i class="fa-brands fa-whatsapp"></i> WhatsApp</div>
+                </label>
+                <label class="source-option">
+                  <input type="radio" name="source" value="word-of-mouth" />
+                  <div class="source-pill"><i class="fa-solid fa-comments"></i> Word of Mouth</div>
+                </label>
+                <label class="source-option">
+                  <input type="radio" name="source" value="google" />
+                  <div class="source-pill"><i class="fa-brands fa-google"></i> Google</div>
+                </label>
+                <label class="source-option">
+                  <input type="radio" name="source" value="facebook" />
+                  <div class="source-pill"><i class="fa-brands fa-facebook-f"></i> Facebook</div>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-nav">
+              <button type="button" class="btn-back" data-current="2">
+                <i class="fa-solid fa-arrow-left"></i> Back
+              </button>
+              <button type="submit" class="btn btn-gold submit-btn">
+                <i class="fa-solid fa-paper-plane"></i> Send Enquiry
+              </button>
+            </div>
+          </div>
+
+          <!-- STEP 4: Success -->
+          <div class="form-step" id="step-3">
+            <div class="form-success">
+              <div class="success-icon">
+                <i class="fa-solid fa-circle-check"></i>
+              </div>
+              <h3>Thank You! 🎉</h3>
+              <p>
+                We've received your enquiry and will get back to you within
+                <strong>24 hours</strong>. In the meantime, feel free to reach
+                out to us directly on WhatsApp for a quicker response.
+              </p>
+              <div class="success-actions">
+                <a href="https://wa.me/919867934625" class="btn btn-gold" target="_blank" rel="noopener">
+                  <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+                </a>
+                <a href="index.html" class="btn-back" style="margin-top:0;">
+                  <i class="fa-solid fa-house"></i> Back to Home
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== MEMBER PLANS ===================== -->
+  <section class="member-plans section-padding">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Exclusive Membership</span>
+        <h2 class="section-title">Our <span class="gold">Member Plans</span></h2>
+        <p class="section-subtitle">
+          Join our exclusive community and enjoy priority bookings, special discounts,
+          and a truly personalised experience all year round.
+        </p>
+      </div>
+
+      <div class="plans-grid">
+
+        <!-- Plan 1: Walk-in -->
+        <div class="plan-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="plan-header">
+            <div class="plan-icon"><i class="fa-solid fa-person-walking"></i></div>
+            <h3>Walk-In</h3>
+            <p class="plan-tagline">Perfect for first-timers &amp; casual orders</p>
+          </div>
+          <div class="plan-price">
+            <span class="price-label">No membership needed</span>
+            <span class="price-main">₹ Pay<br/><small>per garment</small></span>
+          </div>
+          <ul class="plan-features">
+            <li><i class="fa-solid fa-check"></i> Standard queue &amp; scheduling</li>
+            <li><i class="fa-solid fa-check"></i> Full garment customisation</li>
+            <li><i class="fa-solid fa-check"></i> 3–4 week standard turnaround</li>
+            <li><i class="fa-solid fa-check"></i> Quality assurance guaranteed</li>
+            <li class="plan-feature--na"><i class="fa-solid fa-xmark"></i> Priority booking</li>
+            <li class="plan-feature--na"><i class="fa-solid fa-xmark"></i> Member discounts</li>
+          </ul>
+          <a href="#form-section" class="plan-cta plan-cta--outline">Enquire Now</a>
+        </div>
+
+        <!-- Plan 2: Preferred (Popular) -->
+        <div class="plan-card plan-card--featured" data-aos="fade-up" data-aos-delay="200">
+          <div class="plan-badge">Most Popular</div>
+          <div class="plan-header">
+            <div class="plan-icon"><i class="fa-solid fa-star"></i></div>
+            <h3>Preferred</h3>
+            <p class="plan-tagline">For our regular &amp; returning clients</p>
+          </div>
+          <div class="plan-price">
+            <span class="price-label">Annual Membership</span>
+            <span class="price-main">₹499<br/><small>per year</small></span>
+          </div>
+          <ul class="plan-features">
+            <li><i class="fa-solid fa-check"></i> <strong>Priority appointment</strong> booking</li>
+            <li><i class="fa-solid fa-check"></i> <strong>5% off</strong> all stitching charges</li>
+            <li><i class="fa-solid fa-check"></i> 1 free minor alteration per outfit</li>
+            <li><i class="fa-solid fa-check"></i> Monthly new design previews</li>
+            <li><i class="fa-solid fa-check"></i> Faster 2–3 week turnaround</li>
+            <li><i class="fa-solid fa-check"></i> Festive season special offers</li>
+          </ul>
+          <a href="#form-section" class="plan-cta plan-cta--gold">Join Preferred</a>
+        </div>
+
+        <!-- Plan 3: VIP -->
+        <div class="plan-card plan-card--vip" data-aos="fade-up" data-aos-delay="300">
+          <div class="plan-header">
+            <div class="plan-icon"><i class="fa-solid fa-crown"></i></div>
+            <h3>VIP</h3>
+            <p class="plan-tagline">The ultimate tailoring experience</p>
+          </div>
+          <div class="plan-price">
+            <span class="price-label">Annual Membership</span>
+            <span class="price-main">₹1,499<br/><small>per year</small></span>
+          </div>
+          <ul class="plan-features">
+            <li><i class="fa-solid fa-check"></i> <strong>Dedicated &amp; same-week</strong> slots</li>
+            <li><i class="fa-solid fa-check"></i> <strong>10% off</strong> all orders, all year</li>
+            <li><i class="fa-solid fa-check"></i> 2 free alterations per outfit</li>
+            <li><i class="fa-solid fa-check"></i> Personal style consultation (2/yr)</li>
+            <li><i class="fa-solid fa-check"></i> First access to new collections</li>
+            <li><i class="fa-solid fa-check"></i> Exclusive Diwali &amp; festive gift</li>
+          </ul>
+          <a href="#form-section" class="plan-cta plan-cta--dark">Go VIP</a>
+        </div>
+
+      </div>
+
+      <p class="plans-note" data-aos="fade-up">
+        <i class="fa-solid fa-circle-info"></i>
+        Membership prices are indicative. Final pricing is discussed at the boutique.
+        All memberships are valid for one full year from the date of joining.
+      </p>
+
+    </div>
+  </section>
+
+  <!-- ===================== FAQ ===================== -->
+  <section class="faq-section section-padding">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Common Questions</span>
+        <h2 class="section-title">We've Got <span class="gold">Answers</span></h2>
+        <p class="section-subtitle">Everything you need to know before your first visit or first stitch.</p>
+      </div>
+
+      <div class="faq-list" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="faq-item">
+          <button class="faq-question">
+            How long does it take to stitch an outfit?
+            <i class="fa-solid fa-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Standard orders typically take <strong>3–4 weeks</strong> from measurement to delivery.
+              Bridal outfits or heavily embroidered work may take 4–6 weeks. Rush orders (within
+              1 week) are available for select garments — just mention it when you enquire, and
+              we'll do our best to accommodate.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            Do I need to visit in person for measurements?
+            <i class="fa-solid fa-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>
+              For the most accurate fit, we highly recommend an in-person measurement session
+              at our boutique. However, if you're unable to visit, we can guide you on how to
+              self-measure over WhatsApp — and we always schedule at least one trial fitting
+              before final delivery to ensure perfection.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            What fabrics do you work with?
+            <i class="fa-solid fa-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>
+              We work with a wide variety — pure silks, Banarasi, georgette, chiffon,
+              cotton, linen, crepe, designer fabrics, and more. You're welcome to bring your own
+              fabric, or choose from our curated in-store selection. Our team will advise on the
+              best fabric choice for your design and occasion.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            Can you stitch outfits based on reference images or designs?
+            <i class="fa-solid fa-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Absolutely! Bring screenshots, magazine cutouts, Instagram saves, or Pinterest
+              boards — we love working from visual inspiration. Our craftspeople will interpret
+              your reference and adapt it to your measurements and fabric, while discussing any
+              modifications you'd like.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            What is the pricing for stitching?
+            <i class="fa-solid fa-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Pricing depends on the type of garment, complexity of the design, and fabric.
+              A simple kurti may start from ₹350–₹600, while an embroidered blouse or lehenga
+              can range higher. We believe in transparent, upfront pricing with no hidden charges.
+              The best way to get a quote is to enquire via this form or WhatsApp us!
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            Do you offer alterations for old or existing clothes?
+            <i class="fa-solid fa-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Yes, we do! Whether it's resizing an old blouse, adding embellishments, or
+              completely revamping a vintage garment — we take on alteration work. Bring it in
+              and our team will assess what's possible and give you an honest estimate.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            Do I need to book an appointment in advance?
+            <i class="fa-solid fa-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Walk-ins are welcome, but we do recommend booking an appointment — especially
+              during festive seasons (Navratri, Diwali, wedding season) when we get very busy.
+              You can book via WhatsApp or by calling us. Preferred and VIP members get
+              guaranteed priority slots.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            What are your shop hours?
+            <i class="fa-solid fa-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>
+              We are open <strong>Tuesday to Sunday, 8:00 AM – 9:00 PM</strong>.
+              On Mondays, we are open from <strong>9:00 AM – 1:00 PM</strong> only.
+              We observe major public holidays, so please confirm via WhatsApp before visiting.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== VISIT US ===================== -->
+  <section class="visit-us-section section-padding">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Come See Us</span>
+        <h2 class="section-title">Find Us in <span class="gold">Thane</span></h2>
+      </div>
+      <div class="visit-grid">
+
+        <div class="visit-info" data-aos="fade-right">
+          <div class="visit-address-card">
+            <div class="va-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <h4>Our Boutique</h4>
+              <p>Sheetal Creations, Classic Plaza,<br />Gokhale Road, Thane, Maharashtra – 400602</p>
+            </div>
+          </div>
+
+          <div class="visit-hours-card">
+            <h4><i class="fa-solid fa-clock"></i> Shop Hours</h4>
+            <div class="hours-list">
+              <div class="hours-row">
+                <span class="hours-day">Tuesday – Sunday</span>
+                <span class="hours-time">8:00 AM – 9:00 PM</span>
+              </div>
+              <div class="hours-row">
+                <span class="hours-day">Monday</span>
+                <span class="hours-time">9:00 AM – 1:00 PM</span>
+              </div>
+            </div>
+            <div class="hours-note">
+              <i class="fa-solid fa-circle-info"></i>
+              Call ahead on holidays to confirm timings.
+            </div>
+          </div>
+
+          <div class="visit-quick-actions">
+            <a href="https://wa.me/919867934625" class="vqa-btn vqa-whatsapp" target="_blank" rel="noopener">
+              <i class="fa-brands fa-whatsapp"></i>
+              Chat on WhatsApp
+            </a>
+            <a href="tel:+919867934625" class="vqa-btn vqa-call">
+              <i class="fa-solid fa-phone"></i>
+              Call Now
+            </a>
+          </div>
+        </div>
+
+        <div class="visit-map" data-aos="fade-left" data-aos-delay="150">
+          <!--
+            MAP EMBED: Replace this placeholder with a real Google Maps embed.
+            Go to maps.google.com → Search your address → Share → Embed a map → Copy the <iframe> code
+            and paste it in place of the div below.
+          -->
+          <div class="map-placeholder">
+            <i class="fa-solid fa-map-location-dot"></i>
+            <p>Sheetal Creations<br/>Classic Plaza, Gokhale Road<br/>Thane – 400602</p>
+            <a
+              href="https://www.google.com/maps/search/Classic+Plaza+Gokhale+Road+Thane"
+              class="btn btn-outline-white map-btn"
+              target="_blank" rel="noopener"
+            >
+              <i class="fa-solid fa-diamond-turn-right"></i> Open in Google Maps
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== WHATSAPP FLOATING BUTTON ===================== -->
+  <a
+    href="https://wa.me/919867934625"
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener"
+    aria-label="Chat on WhatsApp"
+  >
+    <i class="fa-brands fa-whatsapp"></i>
+    <span class="wa-float-text">Chat with Us</span>
+  </a>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="C:\Users\Vrutika\Downloads\sheetal_creation_logo_2.png" alt="Sheetal Creation" class="footer-logo" />
+          <p class="footer-tagline">Crafting Elegance,<br />Stitch by Stitch.</p>
+          <div class="social-links">
+            <a href="#" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://wa.me/919867934625" class="social-icon" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="collection.html">Collection</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="customize.html">Customize</a></li>
+            <li><a href="enquire.html">Enquire</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact Us</h4>
+          <ul>
+            <li>
+              <i class="fa-solid fa-location-dot"></i>
+              <span>Sheetal Creations, Classic Plaza, Gokhale Road<br />Thane, Maharashtra – 400602</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-phone"></i>
+              <a href="tel:+919867934625">+91 9867934625</a>
+            </li>
+            <li>
+              <i class="fa-brands fa-whatsapp"></i>
+              <a href="https://wa.me/919867934625">WhatsApp Us</a>
+            </li>
+            <li>
+              <i class="fa-solid fa-envelope"></i>
+              <a href="mailto:sheetalcreation7@email.com">sheetalcreation7@email.com</a>
+            </li>
+          </ul>
+        </div>
+        <div class="footer-hours">
+          <h4>Shop Hours</h4>
+          <ul>
+            <li><span>Tue – Sun</span><span>08:00 AM – 09:00 PM</span></li>
+            <li><span>Mon</span><span>09:00 AM – 01:00 PM</span></li>
+          </ul>
+          <div class="footer-badge">
+            <i class="fa-solid fa-award"></i>
+            <span>Trusted Since 1990s</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Sheetal Creation. All rights reserved.</p>
+        <p>Designed with <i class="fa-solid fa-heart" style="color:#C9A84C"></i> for Sheetal Creation</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== SCRIPTS ===================== -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/enquire.js"></script>
+
+</body>
+</html>
